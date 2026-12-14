@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Your Name] – Aspiring Penetration Tester</title>
+<meta name="description" content="Engineering student focused on penetration testing and network security. Write-ups, projects and skills.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2f5; --surface:#ffffff; --ink:#14212b; --muted:#52626f; --line:#cfd9e0;
+  --accent:#2447e8; --panel:#101a24; --panel-ink:#d7e3ec; --ok:#5fd68a;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0e151c; --surface:#16212b; --ink:#e6eef4; --muted:#93a4b2; --line:#26343f; --accent:#7f98ff; --panel:#0a1016; --panel-ink:#d7e3ec;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "Figtree",system-ui,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+nav{display:flex;gap:1.5rem;padding:1.25rem 0;font-weight:500;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--accent)}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:700;letter-spacing:-.02em}
+h2{font-size:1.9rem;font-weight:700;margin-bottom:1.25rem}
+h3{font-size:1.2rem;font-weight:700}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:center;padding:3rem 0 4rem}
+.hero p.lead{font-size:1.2rem;max-width:34rem;color:var(--muted);margin:1.25rem 0 1.75rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:.4rem;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{color:var(--accent)}
+.scan{background:var(--panel);color:var(--panel-ink);border-radius:.6rem;padding:1.25rem 1.4rem;font:500 .88rem/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto}
+.scan .dim{color:#7d92a3}
+.scan .open{color:var(--ok)}
+.scan table{border-collapse:collapse;margin-top:.6rem;width:100%}
+.scan td{padding:.05rem 1rem .05rem 0;white-space:nowrap}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+.entry{background:var(--surface);border:1px solid var(--line);border-radius:.5rem;padding:1.25rem 1.4rem;margin-bottom:1rem}
+.entry p{margin:.4rem 0 .6rem;color:var(--muted)}
+.meta{font-size:.9rem;color:var(--muted)}
+.tag{display:inline-block;font-size:.82rem;font-weight:600;padding:.1rem .55rem;border-radius:1rem;border:1px solid var(--line);margin:.15rem .25rem .15rem 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem}
+.cols h3{margin-bottom:.6rem}
+ul.plain{list-style:none;padding:0;margin:0}
+ul.plain li{padding:.25rem 0}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line)}
+@media(max-width:46rem){.hero{grid-template-columns:1fr;padding-top:1.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a href="#writeups">Write-ups</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <h1>[Your Name]</h1>
+      <p class="lead">Engineering student, future pentester. I learn by taking things apart: networks, machines, and CTF challenges, then writing up how I got in and how it should be fixed.</p>
+      <div class="btns">
+        <a class="btn primary" href="#writeups">Read my write-ups</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="scan" role="img" aria-label="Sample scan output listing skills as open ports">
+      <span class="dim">$</span> nmap -sV [your-name]<br>
+      <span class="dim">Host is up. Services found:</span>
+      <table>
+        <tr><td>22/tcp</td><td class="open">open</td><td>linux</td></tr>
+        <tr><td>80/tcp</td><td class="open">open</td><td>web app testing</td></tr>
+        <tr><td>443/tcp</td><td class="open">open</td><td>burp suite</td></tr>
+        <tr><td>445/tcp</td><td class="open">open</td><td>enumeration</td></tr>
+        <tr><td>8000/tcp</td><td class="open">open</td><td>python scripting</td></tr>
+        <tr><td>9999/tcp</td><td class="open">open</td><td>write-ups</td></tr>
+      </table>
+      <span class="dim">Seeking: internships, mentorship</span>
+    </div>
+  </header>
+
+  <section id="writeups">
+    <h2>Write-ups</h2>
+    <article class="entry">
+      <h3><a href="#">[Machine or room name]</a></h3>
+      <p class="meta">[Platform: TryHackMe / Hack The Box] · [Difficulty] · [Date]</p>
+      <p>[One or two sentences: what the target was, how you found the foothold, how you escalated, and how it should be fixed.]</p>
+      <span class="tag">Nmap</span><span class="tag">Enumeration</span><span class="tag">Privilege escalation</span>
+    </article>
+    <article class="entry">
+      <h3><a href="#">[Second write-up title]</a></h3>
+      <p class="meta">[Platform] · [Difficulty] · [Date]</p>
+      <p>[Short summary of the goal, your method, and the remediation.]</p>
+      <span class="tag">Burp Suite</span><span class="tag">Web</span>
+    </article>
+    <article class="entry">
+      <h3><a href="#">[Third write-up title]</a></h3>
+      <p class="meta">[Platform] · [Difficulty] · [Date]</p>
+      <p>[Short summary of the goal, your method, and the remediation.]</p>
+      <span class="tag">Linux</span><span class="tag">Networking</span>
+    </article>
+    <p class="meta">Only retired machines and rooms are published here, in line with each platform's rules.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="entry">
+      <h3><a href="#">[Home lab]</a></h3>
+      <p>[What you built, for example a virtual network with a Kali attacker and vulnerable targets, and what you practice on it.]</p>
+    </article>
+    <article class="entry">
+      <h3><a href="#">[Script or tool]</a></h3>
+      <p>[What it does, for example a Python port scanner or log parser, and what you learned writing it.]</p>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>Skills and certifications</h2>
+    <div class="cols">
+      <div>
+        <h3>Tools</h3>
+        <ul class="plain"><li>Nmap</li><li>Wireshark</li><li>Burp Suite</li><li>[Add what you use]</li></ul>
+      </div>
+      <div>
+        <h3>Foundations</h3>
+        <ul class="plain"><li>TCP/IP and DNS</li><li>Linux command line</li><li>Python and Bash</li><li>Vulnerability assessment</li></ul>
+      </div>
+      <div>
+        <h3>Certifications</h3>
+        <ul class="plain"><li>[Cert name] (in progress)</li><li>[Cert name] (earned, year)</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I'm looking for internships and mentorship, and I'm happy to talk with anyone in security.</p>
+    <ul class="plain">
+      <li><a href="https://www.linkedin.com/in/[your-profile]">LinkedIn</a></li>
+      <li><a href="https://github.com/[your-username]">GitHub</a></li>
+      <li><a href="mailto:[your-email]">[your-email]</a></li>
+    </ul>
+  </section>
+
+  <footer>© 2026 [Your Name]. All testing described here was done on lab environments I was authorized to use.</footer>
+</div>
+</body>
+</html>
